@@ -1,0 +1,84 @@
+body{
+    background-color: #222831;
+    margin: 0;
+}
+
+.ui img{
+    width: 50px;
+}
+
+.ui{
+    background-color: #2577f2;
+    display: flex;
+    justify-content: space-between;
+}
+
+
+
+.jk:hover{
+    background-color: antiquewhite;
+    border-radius: 20px;
+    padding: 2px;
+}
+
+.ser{
+    padding-top: 15px;
+
+}
+
+.gh{
+    background-color: hwb(0 27% 7% / 0.784);
+    border-radius: 20px;
+    padding: 5px;
+}
+
+.gh:hover{
+    background-color: aliceblue;
+}
+
+.lp{
+    display: flex;
+    color: aliceblue;
+    margin-left: 20px;
+    margin-top: 20px;
+
+}
+
+.mn img{
+    margin-top: 20px;
+    margin-right: 20px;
+    border-radius: 20px;
+}
+
+.se{
+    color: aliceblue;
+    margin-left: 20px;
+}
+
+.yu img{
+    width: 40px;
+}
+
+.jh{
+    color: aliceblue;
+    margin-left: 20px;
+}
+
+.bn{
+    display: flex;
+    margin-left: 550px;
+    gap: 12px;
+}
+
+@media screen and (max-width:400px) {
+    body{
+        width: 100%;
+    }
+}
+
+
+@media screen and (min-width:401px) and (max-width:600px) {
+    body{
+        width: 40%;
+    }
+}
